@@ -1,0 +1,8 @@
+.gradle/
+.idea/
+local.properties
+build/
+__pycache__/
+*.pyc
+.venv/
+oracleJdk-25/
